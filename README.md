@@ -18,8 +18,6 @@
 * **[AI Job Search Automation](https://github.com/pramod-vishwakarma/ai-job-search)** — Python-based intelligent job discovery and matching pipeline leveraging AI workflows.
 * **[Portfolio & Design Showcase](https://pramodvishwakarma.vercel.app/)** — Interactive web portfolio highlighting UI architecture, frontend engineering projects, and visual design work.
 
-*(💡 Tip: Replace or add links here to any public React component libraries, performance benchmarks, or IIT Roorkee AI capstone repos as you publish them.)*
-
 ---
 
 ### 🛠 Core Technical Stack
