@@ -5,7 +5,7 @@
 ---
 
 ### 🚀 About Me
-- 💼 **Lead Frontend Developer** at [Unravel](https://unravel.com) — architecting modern, high-performance web experiences.
+- 💼 **Lead Frontend Developer** at Unravel — architecting modern, high-performance web experiences.
 - 🤖 Pursuing the **Advanced AI Engineering Program** from **IIT Roorkee** (in collaboration with Scaler), focusing on LLMs, attention mechanisms, and RAG pipelines.
 - 🎨 Bridging design and engineering with a strong focus on UI/UX systems, accessibility, and clean component architecture.
 - 🎓 Master of Computer Applications (**MCA**) from the University of Jaipur.
@@ -47,5 +47,4 @@
 
 ### 🤝 Connect With Me
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pramodvishwakarma.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pramod-vishwakarma/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pramodvish_)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pramodvishwakarma/)
